@@ -20,7 +20,7 @@ theme = "dracula"
 [appearance.window]
 override_blur = 20
 zoom_level = 100
-override_opacity = 60
+override_opacity = 40
 
 [appearance.panes]
 should_dim_inactive_panes = false
@@ -77,6 +77,7 @@ is_any_ai_enabled = false
 
 [agents.warp_agent.input]
 nld_in_terminal_enabled = true
+ai_auto_detection_enabled = false
 
 [agents.execution_profiles]
 
@@ -117,7 +118,11 @@ run_agents = "always_ask"
 web_search_enabled = true
 write_to_pty = "always_ask"
 
+[agents.profiles]
+agent_mode_execute_readonly_commands = true
+
 [notifications]
+toast_duration_secs = 8
 
 [notifications.preferences]
 is_agent_task_completed_enabled = true

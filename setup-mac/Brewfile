@@ -23,7 +23,6 @@ brew 'skaffold'
 brew 'kustomize'
 brew 'hashicorp/tap/terraform'
 brew 'k9s'
-brew 'chainctl'
 brew 'cilium-cli'
 brew 'linkerd' 
 brew 'gh'  # GitHub CLI
@@ -39,6 +38,7 @@ brew 'bats-core'
 brew 'duckdb'
 brew 'duti' # Set default apps for file types
 brew 'python@3.12'
+brew 'uv'
 
 cask 'visual-studio-code'
 cask 'git-credential-manager'
@@ -55,6 +55,7 @@ cask 'windows-app'
 cask 'claude'
 cask 'copilot-cli'
 cask 'claude-code'
+cask 'chainctl'
 
 # Will not be installed from homebrew soon, so download from https://github.com/MicrosoftDocs/PowerShell-Docs/blob/main/reference/docs-conceptual/install/install-powershell-on-macos.md#install-the-package-via-direct-download
 #cash 'powershell' 
