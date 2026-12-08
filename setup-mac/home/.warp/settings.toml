@@ -64,6 +64,7 @@ custom_secret_regex_list = [
   { name = "Anthropic API Key", pattern = '\bsk-ant-api\d{0,2}-[a-zA-Z0-9\-]{80,120}\b' },
   { name = "Generic SK API Key", pattern = '\bsk-[a-zA-Z0-9\-]{10,100}\b' },
   { name = "Fireworks API Key", pattern = '\bfw_[a-zA-Z0-9]{24}\b' },
+  { name = "Warp API Key", pattern = '\bwk-[0-9]+\.[A-Fa-f0-9.\-]+\b' },
 ]
 
 [privacy.secret_redaction]
@@ -78,6 +79,10 @@ is_any_ai_enabled = false
 [agents.warp_agent.input]
 nld_in_terminal_enabled = true
 ai_auto_detection_enabled = false
+
+[agents.warp_agent.other]
+show_agent_notifications = true
+show_conversation_history = true
 
 [agents.execution_profiles]
 
@@ -121,6 +126,9 @@ write_to_pty = "always_ask"
 [agents.profiles]
 agent_mode_execute_readonly_commands = true
 
+[agents.third_party]
+should_render_cli_agent_toolbar = true
+
 [notifications]
 toast_duration_secs = 8
 
@@ -136,6 +144,7 @@ play_notification_sound = true
 [general]
 quit_on_last_window_closed = true
 login_item = false
+default_session_mode = "agent"
 
 [terminal]
 
@@ -144,4 +153,14 @@ honor_ps1 = true
 input_box_type_setting = "classic"
 
 [account]
-is_settings_sync_enabled = true
+is_settings_sync_enabled = false
+
+[code]
+
+[code.editor]
+show_code_review_button = true
+show_project_explorer = true
+show_global_search = true
+
+[warp_drive]
+enabled = true

@@ -21,10 +21,10 @@ function setup_oh_my_zsh {
   fi
 }
 
-function setup_dotnet {
-  # TODO: Detect it Dotnet core is installed and if not, output a link to install from
-  echo "Installing .NET Core"
-}
+# function setup_dotnet {
+#   # TODO: Detect it Dotnet core is installed and if not, output a link to install from
+#   echo "Installing .NET Core"
+# }
 
 function setup_rust {
   echo "Setting up Rust"
@@ -217,9 +217,9 @@ system_type=$(uname -s)
 if [[ "$system_type" = "Darwin" ]]; then
   setup_brew
   setup_oh_my_zsh
-  setup_dotnet
+  #setup_dotnet
   setup_rust
-  setup_xcode
+  #setup_xcode
   config_git
   config_jdk
   config_k8s
